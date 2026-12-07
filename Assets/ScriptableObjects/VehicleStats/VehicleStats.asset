@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b82d4866b7685a74f81cd5830cd6cce5, type: 3}
+  m_Name: VehicleStats
+  m_EditorClassIdentifier: Assembly-CSharp::VehicleStats
+  speed: 40
+  accRate: 20
+  health: 250
+  steerAngle: 60
+  steerSpeed: 100
+  BreakTorque: 1000

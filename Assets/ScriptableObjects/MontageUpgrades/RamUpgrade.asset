@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a87ecf6a47e847d489e5f1832dcdea84, type: 3}
+  m_Name: RamUpgrade
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponUpgradeStats
+  weaponPrefab: {fileID: 6575903010100162500, guid: 0c3f0ffe2d5bea54ca1b8f67441e5f10, type: 3}
+  costs:
+  - dropType: 0
+    amount: 85
+  cardArt: {fileID: 0}
+  upgradeTitle: Crushing Ram I
+  upgradeDescription: A Block of Heavy Steel That Crushes Enemies On Hit. The Strength
+    Of The Hit Scales With Vehicle's Speed.
+  isUnique: 1

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c5ee3a47e10fdc42b1145cd14dbcf65, type: 3}
+  m_Name: DefaultNPCStats
+  m_EditorClassIdentifier: Assembly-CSharp::DefaultNPCStats
+  speed: 12
+  accRate: 50
+  contactDamage: 10
+  damageTime: 0.7
+  health: 20
+  drop: {fileID: 9196646760998200370, guid: de7704f92df79e2489479d3d0fb01233, type: 3}

@@ -1,0 +1,14 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+[CreateAssetMenu(fileName = "DeviceUpgrade", menuName = "Scriptable Objects/DeviceUpgrade")]
+public class DeviceUpgradeStats : ScriptableObject
+{
+    [SerializeField] public GameObject devicePrefab;//технически ап под ракетницу находится в самом префабе, но мб имеет смысл
+    //выводить эти данные отдельно
+    [SerializeField] public List<Cost> costs;
+    [SerializeField] public Sprite cardArt;
+    [SerializeField] public string upgradeTitle;
+    [SerializeField] public string upgradeDescription;
+    [SerializeField] public bool isUnique;// должна ли быть макс одна копия префаба
+}

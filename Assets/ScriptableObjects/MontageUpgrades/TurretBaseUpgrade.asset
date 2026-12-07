@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a87ecf6a47e847d489e5f1832dcdea84, type: 3}
+  m_Name: TurretBaseUpgrade
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponUpgradeStats
+  weaponPrefab: {fileID: 3307498542781585066, guid: bb4676c0bc603744eb113231a1b37d41, type: 3}
+  costs:
+  - dropType: 0
+    amount: 50
+  cardArt: {fileID: 0}
+  upgradeTitle: Turret Machine Gun I
+  upgradeDescription: Basic Weapon That Shoots Hitscan Projectiles With Low Cooldown.
+  isUnique: 0

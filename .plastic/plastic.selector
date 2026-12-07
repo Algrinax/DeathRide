@@ -1,0 +1,4 @@
+repository "ShootemUp_VampireLike_TestProject/ShootemUp_VampireLike_TestProject@7972529777747@cloud"
+  path "/"
+    br "/main"
+    co "/main"
